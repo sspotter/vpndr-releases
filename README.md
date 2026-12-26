@@ -3,7 +3,7 @@
 Vpndr blocks ads, popups and dangerous addresses on Windows, Ubuntu and in your browser. This repository holds only the
 downloads.
 
-**[Download the newest version](https://github.com/sspotter/vpndr-releases/releases/latest)**. The install steps are on that page.
+**[Get Vpndr](https://sspotter.github.io/vpndr-releases/)**, or go straight to the [newest release](https://github.com/sspotter/vpndr-releases/releases/latest).
 
 | Part | What it does |
 |---|---|

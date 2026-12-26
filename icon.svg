@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <clipPath id="shield"><path d="M64 4 118 23v38c0 32-22 54-54 64C32 115 10 93 10 61V23z"/></clipPath>
+  <g clip-path="url(#shield)">
+    <rect width="128" height="128" fill="#1a1f26"/>
+    <path d="M-4 -6 64 62 132-6M-4 34 64 102 132 34M-4 74 64 142 132 74" fill="none" stroke="#f4b83b" stroke-width="21"/>
+  </g>
+</svg>

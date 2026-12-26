@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vpndr: block ads, popups and dangerous addresses</title>
+<meta name="description" content="Free ad, popup and phishing blocker for Windows, Ubuntu and your browser. Download the desktop app and the extension.">
+<meta property="og:title" content="Vpndr"><meta property="og:description" content="Blocks ads, popups and dangerous addresses on Windows, Ubuntu and in your browser.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light;--amber:#f5b83d;--deep:#e09f1c;--ink:#151d23;--panel:#1e2a32;--bone:#f4ecda;--mint:#6fdcae;--red:#e5484d}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{background:#fff;color:var(--ink);font:17px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand{font-family:Bahnschrift,"DIN Alternate","Roboto Condensed","Arial Narrow",sans-serif;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,60px)}h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:12px}h3{font-size:22px}
+a{color:inherit;text-underline-offset:3px}
+img,svg{max-width:100%;display:block}
+code{font-family:"Cascadia Mono",Consolas,Menlo,monospace;font-size:.9em;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.band{padding:clamp(40px,5.5vw,80px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.hero{background:var(--amber);padding-bottom:0;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;margin:-16px 0 clamp(28px,4vw,56px)}
+.brand{display:flex;gap:10px;align-items:center;font-size:24px;font-weight:700;margin-right:auto}.brand img{width:34px}
+nav a{padding:8px 0}
+.lead{font-size:20px;max-width:38em;margin:18px 0 26px}
+.get{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 22px;border-radius:8px;border:2px solid var(--ink);font-weight:600;text-decoration:none;background:none;color:inherit}
+.btn:hover{background:#0001}.btn.go{background:var(--ink);color:#fff}.btn.go:hover{background:#2a3841}
+.ver{font-size:15px;margin-top:14px}
+.gate{display:block;width:100%;border:0;background:none;padding:0;cursor:pointer;margin-top:clamp(12px,3vw,32px);font:inherit;color:inherit}
+.gate svg{width:100%;height:auto;overflow:visible}
+.arm{transform-origin:196px 160px;transition:transform .55s cubic-bezier(.3,1.35,.5,1)}
+.up .arm{transform:rotate(-9deg)}.lamp{fill:var(--mint)}.up .lamp{fill:var(--red)}
+.gate .on,.gate .off{font:600 19px "Segoe UI",system-ui,sans-serif;fill:#fff}.gate .off,.up .on{display:none}.up .off{display:inline}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:center}
+.two.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.two ul{padding-left:20px;margin-top:14px}li{margin:7px 0}
+.shot{border-radius:10px;width:100%;height:auto}
+.light .shot{box-shadow:0 10px 34px #1b3a5c30}
+.dark .shot{border:1px solid #33444f}.dark{background:var(--ink);color:var(--bone)}.dark :focus-visible{outline-color:var(--amber)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:28px}
+.steps ol{padding-left:20px;margin:12px 0 18px}
+.steps>div{display:flex;flex-direction:column}.steps .btn{margin-top:auto;align-self:start}
+.note{margin-top:32px;max-width:46em}
+.facts{background:var(--bone)}
+.facts dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px clamp(24px,5vw,72px);margin-top:22px}
+dt{font-weight:700}
+footer{background:var(--ink);color:var(--bone);font-size:15px}footer p+p{margin-top:8px}
+@media(max-width:820px){.two,.two.flip,.steps,.facts dl{grid-template-columns:minmax(0,1fr)}.flip .shot{order:2}.gate .on,.gate .off{font-size:34px}nav{margin-top:-20px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <nav aria-label="Page"><span class="brand"><img src="icon.svg" alt="" width="34" height="34">Vpndr</span><a href="#install">Install</a><a href="#know">Good to know</a><a href="https://github.com/sspotter/vpndr-releases/releases">All versions</a></nav>
+  <h1>Ads, popups and dangerous sites stop here</h1>
+  <p class="lead">A desktop app for every program on your computer, and a browser extension for the tricks inside web pages. Use one or both. Free, with no account.</p>
+  <div class="get">
+    <a class="btn go" data-file="setup-exe" href="https://github.com/sspotter/vpndr-releases/releases/latest">Download for Windows</a>
+    <a class="btn" data-file="chrome" href="https://github.com/sspotter/vpndr-releases/releases/latest">Get the browser extension</a>
+    <a class="btn" data-file="setup-linux" href="https://github.com/sspotter/vpndr-releases/releases/latest">Download for Ubuntu</a>
+  </div>
+  <p class="ver" id="ver">Newest version, from GitHub</p>
+  <button class="gate" id="gate" type="button" aria-pressed="true" aria-label="Barrier: blocking is on. Press to lift it">
+    <svg viewBox="0 0 1180 330" aria-hidden="true">
+      <defs><pattern id="tape" width="76" height="76" patternUnits="userSpaceOnUse" patternTransform="skewX(-32)"><rect width="76" height="76" fill="#fff"/><rect width="38" height="76" fill="#151d23"/></pattern></defs>
+      <path d="M-1500 296H2700V420H-1500z" fill="#151d23"/>
+      <path d="M1034 176h26v122h-26z" fill="#b87f10"/><path d="M1022 170h50v14h-50z" fill="#151d23"/>
+      <g class="arm"><rect x="176" y="126" width="884" height="68" rx="12" fill="url(#tape)" stroke="#151d23" stroke-width="7"/><path d="M184 180h868v8q0 3-6 3H190q-6 0-6-3z" fill="#151d23" opacity=".16"/></g>
+      <path d="M120 298V96q0-20 20-20h90q20 0 20 20v202z" fill="#f4ecda" stroke="#151d23" stroke-width="7"/><path d="M212 80h18q17 0 17 17v198h-35z" fill="#d9ccaf"/>
+      <circle class="lamp" cx="172" cy="134" r="24" stroke="#151d23" stroke-width="7"/>
+      <text class="on" x="590" y="322" text-anchor="middle">Blocking is on. Press the barrier to lift it</text><text class="off" x="590" y="322" text-anchor="middle">Blocking is off. Press to lower it</text>
+    </svg>
+  </button>
+</div></header>
+<main>
+<section class="band light"><div class="in two">
+  <div><h2>The desktop app covers every program</h2><p>It refuses ad, phishing and malware addresses before anything connects to them, in browsers and in other programs.</p>
+  <ul><li>Tells you when something changes your startup programs, network settings or certificates, and lets you undo it</li><li>Hands new downloads to the antivirus you already have</li><li>Keeps its log on your computer for 30 days, or not at all</li></ul></div>
+  <img class="shot" src="desktop.png" width="1100" height="760" alt="The Vpndr window: the barrier is down, with counts of what was blocked and which browsers are covered" loading="lazy">
+</div></section>
+<section class="band dark"><div class="in two flip">
+  <img class="shot" src="xray.jpg" width="1024" height="640" alt="X-ray view of a web page, showing an invisible ad layer lying over the play button" loading="lazy">
+  <div><h2>The extension stops tricks inside pages</h2><p>Some sites lay an invisible sheet over the Play button, so your click opens an ad. Vpndr removes it and shows you what was there.</p>
+  <ul><li>Stops popups, unwanted tabs and forced redirects</li><li>Hides leftover ad boxes and skips YouTube video ads</li><li>Warns about fake support pages and lookalike addresses</li><li>“Site broken?” finds which protection got in the way</li></ul></div>
+</div></section>
+<section class="band" id="install"><div class="in"><h2>Install</h2>
+  <div class="steps">
+    <div><h3>Windows</h3><ol><li>Open the file you downloaded.</li><li>Windows warns about an unknown publisher, because Vpndr is not signed yet. If you see “Windows protected your PC”, choose <b>More info</b>, then <b>Run anyway</b>.</li><li>Answer <b>Yes</b>. The icon appears next to the clock.</li></ol><a class="btn go" data-file="setup-exe" href="https://github.com/sspotter/vpndr-releases/releases/latest">Download for Windows</a></div>
+    <div><h3>Chrome, Edge, Brave</h3><ol><li>Unzip the download into a folder you will keep.</li><li>Open <code>chrome://extensions</code> and switch on <b>Developer mode</b>.</li><li>Press <b>Load unpacked</b> and choose that folder.</li></ol><a class="btn go" data-file="chrome" href="https://github.com/sspotter/vpndr-releases/releases/latest">Get the extension</a></div>
+    <div><h3>Ubuntu</h3><ol><li>Open a terminal in your downloads folder.</li><li>Run <code>chmod +x vpndr-setup-*-linux</code></li><li>Run <code>sudo ./vpndr-setup-*-linux</code></li></ol><a class="btn go" data-file="setup-linux" href="https://github.com/sspotter/vpndr-releases/releases/latest">Download for Ubuntu</a></div>
+  </div>
+  <p class="note"><b>Firefox:</b> there is <a data-file="firefox" href="https://github.com/sspotter/vpndr-releases/releases/latest">a build to try</a>, but Mozilla has not signed it yet, so Firefox removes it when it restarts.</p>
+</div></section>
+<section class="band facts" id="know"><div class="in"><h2>Good to know</h2><dl>
+  <div><dt>It is not a VPN</dt><dd>It blocks bad addresses on your own computer. It does not hide where you are.</dd></div>
+  <div><dt>What has been tested</dt><dd>The desktop app runs on Windows 11 and Ubuntu 24.04. Windows 10 and Ubuntu 22.04 should work but are untested.</dd></div>
+  <div><dt>If a browser goes around it</dt><dd>Some browsers use their own secure DNS. The Vpndr window tells you and offers <b>Fix it</b>. The browser then says it is “managed by your organization”.</dd></div>
+  <div><dt>Updates</dt><dd>The desktop app looks once a day and installs only when you say so. In the extension, press <b>Check for updates</b> in Settings.</dd></div>
+  <div><dt>Your data</dt><dd>No account and no analytics. Your log and statistics stay on your device.</dd></div>
+  <div><dt>Removing it</dt><dd>Windows Settings, then Apps, then Vpndr. Your network settings are put back.</dd></div>
+</dl></div></section>
+</main>
+<footer class="band"><div class="in"><p>Blocklists: <a href="https://easylist.to/">EasyList</a> (GPLv3 / CC BY-SA 3.0), <a href="https://github.com/Phishing-Database/Phishing.Database">Phishing.Database</a> (MIT), <a href="https://majestic.com/reports/majestic-million">Majestic Million</a> (CC BY 3.0).</p><p><a href="https://github.com/sspotter/vpndr-releases/releases">All versions and checksums</a></p></div></footer>
+<script>
+{
+  const gate = document.getElementById('gate');
+  gate.onclick = () => { const up = gate.classList.toggle('up'); gate.setAttribute('aria-pressed', String(!up)); gate.setAttribute('aria-label', up ? 'Barrier: blocking is off. Press to lower it' : 'Barrier: blocking is on. Press to lift it'); };
+  // Points the buttons at the newest files. Without an answer they open the release page instead.
+  const kinds = {'setup-exe': /^vpndr-setup-[\d.]+\.exe$/, 'setup-linux': /^vpndr-setup-[\d.]+-linux$/, chrome: /^vpndr-chrome-[\d.]+\.zip$/, firefox: /^vpndr-firefox-[\d.]+\.zip$/};
+  const home = 'https://github.com/sspotter/vpndr-releases/releases/download/';
+  fetch('https://api.github.com/repos/sspotter/vpndr-releases/releases/latest').then(r => r.ok ? r.json() : Promise.reject()).then(r => {
+    for (const a of document.querySelectorAll('[data-file]')) {
+      const f = r.assets.find(x => kinds[a.dataset.file].test(x.name));
+      if (f && f.browser_download_url.startsWith(home)) a.href = f.browser_download_url;
+    }
+    document.getElementById('ver').textContent = 'Version ' + r.tag_name.replace(/^v/, '') + ', ' + new Date(r.published_at).toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric'});
+  }).catch(() => {});
+}
+</script>
+</body>
+</html>

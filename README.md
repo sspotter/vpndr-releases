@@ -1,16 +1,17 @@
 # Vpndr downloads
 
-Vpndr blocks ads, popups and dangerous addresses on Windows, Ubuntu and in your browser. This repository holds only the
+Vpndr blocks ads, popups and dangerous addresses on Windows, Ubuntu, Android and in your browser. This repository holds only the
 downloads.
 
-**[Get Vpndr](https://sspotter.github.io/vpndr-releases/)**, or go straight to the [newest release](https://github.com/sspotter/vpndr-releases/releases/latest).
+**[Get Vpndr](https://sspotter.github.io/vpndr-releases/)**, see its [features in pictures](https://sspotter.github.io/vpndr-releases/features.html), or go straight to the [newest release](https://github.com/sspotter/vpndr-releases/releases/latest).
 
 | Part | What it does |
 |---|---|
 | Desktop app (Windows, Ubuntu) | Blocks ad, phishing and malware addresses for every program on the computer |
+| Phone app (Android 10 and later) | Blocks ad and scam addresses in every app on the phone |
 | Browser extension (Chrome, Edge, Brave, Firefox) | Stops popups, forced redirects and ads inside web pages |
 
-The desktop app is not a VPN and does not hide where you are. It is not signed yet, so Windows warns about an unknown
+Vpndr does not hide where you are. The desktop app is not signed yet, so Windows warns about an unknown
 publisher.
 
 ## Lists
